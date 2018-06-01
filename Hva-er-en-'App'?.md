@@ -1,6 +1,6 @@
 # Hva er en App?
 En App er et forsøk på å organisere prosjektet inn i mindre deler med separat funksjonalitet.
-For eksempel er `Events` og ``Webshop` separate Apps, ettersom de ikke har noe med hverandre å gjøre.
+For eksempel er `Events` og ``Webshop`` separate Apps, ettersom de ikke har noe med hverandre å gjøre.
 
 Apps ligger i `src/` mappen i prosjektet.
 
