@@ -2,7 +2,8 @@
 
 ## Onlineweb4
 OW4 needs a few new API endpoints to match the functionality of OWF.
-FOr the currently implemented parts of OWF, these are:
+For the currently implemented parts of OWF, these are:
+(There are probably more, create/list them if you want?)
 
 ### Profile
 
@@ -36,6 +37,8 @@ FOr the currently implemented parts of OWF, these are:
 - [ ] Add image to API endpoint
 
 ## Onlineweb Frontend
+
+Would be nice with some animation across the board?
 
 ### Design choices
 - [ ] Figure out how to handle filtering on API requests in an orderly fashion that can be replicated for multiple endpoints. Search has an implemented solution, but I think it is a little 'wrong', but at least it is organized.
