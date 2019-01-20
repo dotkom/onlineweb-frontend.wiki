@@ -8,14 +8,14 @@ For the currently implemented parts of OWF, these are:
 ### Profile
 
 #### For currently logged in user specifically
-- [ ] GET/POST for Privacy
+- [x] GET/POST for Privacy
 - [ ] GET/POST for Email
 - [ ] GET for Payments
 - [ ] GET for Penalties (marks and suspension separately)
 - [ ] GET/POST for 'My Profile'
 
 #### General
-- [ ] GET for list of 'Public Profiles'
+- [x] GET for list of 'Public Profiles'
 
 ### Events
 
@@ -47,24 +47,24 @@ Would be nice with some animation across the board?
 
 #### Frontpage / Events Page
 This is mostly in a prototyped stage.
-- [ ] Calendar view needs some small fine-tuning. Mostly on the height of the cells. The should be equal, but I cant figure out how to get them equal when the width is based fractions of the container width.
-- [ ] List view needs a lot of CSS work to make it work, have a look at it.
+- [x] Calendar view needs some small fine-tuning. Mostly on the height of the cells. The should be equal, but I cant figure out how to get them equal when the width is based fractions of the container width.
+- [x] List view needs a lot of CSS work to make it work, have a look at it.
 - [ ] List view needs to implement filtering functionality. Have a look at the Search filter from Profile?
 - [ ] Image view needs fine-tuning of CSS, and categorization of columns based on EventType.
 
 #### Single Event Page
-- [ ] This needs to be implemented, not even started, not even ported. Implement from scratch, look to Figma and Event Docs for inspiration.
+- [x] This needs to be implemented, not even started, not even ported. Implement from scratch, look to Figma and Event Docs for inspiration.
 
 ### Profile
 
 #### General
-- [ ] Routing is not implemented correctly, plz fix.
+- [x] Routing is not implemented correctly, plz fix.
 
 #### Search
 - [ ] Search is kinda implemented, requires an endpoint to work with, but after that, not that much needs to be done?
 
 #### My Profile
-- [ ] Tweak the CSS of Profile.
+- [x] Tweak the CSS of Profile.
 - [ ] Enable editing of 'My Profile'.
 
 #### Public Profile
@@ -73,14 +73,14 @@ This is mostly in a prototyped stage.
 #### Settings
 Some settings are unimplemented. Those who are implemented; Mails, Privacy, Penalties, Payments(?).
 
-- [ ] Implement Membership
+- [x] Implement Membership
 - [ ] Implement Password
 - [ ] implement Apps?
 
 ### Header
-- [ ] Reimplement, plz.
+- [x] Reimplement, plz.
 
 ### Authentication
-- [ ] Implement Open ID Connect to OW4
-- [ ] Extend global logged-in functionality (React 16.3 Context or Redux?)
-- [ ] Implement caching of sessions with localstorage?
+- [x] Implement Open ID Connect to OW4
+- [x] Extend global logged-in functionality (React 16.3 Context or Redux?)
+- [x] Implement caching of sessions with localstorage?
