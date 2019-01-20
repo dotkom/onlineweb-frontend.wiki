@@ -1,15 +1,16 @@
-# Hva er Onlineweb Frontend?
+# What is Onlineweb Frontend?
 
-Dette prosjektet er et forsøk på å dra mesteparten av frontend funksjonaliteten i Onlineweb 4 ut til sin egen React applikasjon.
+This project aims to create a new and complete front-end for Linjeforeningen Online.
 
-## Hvorfor?
-Slik det har vært frem til nå har det vært vanskelig å jobbe med et så stort prosjekt.
-Dette er et forsøk på å gjøre det lette å sette seg inn i ting.
+## Why create a new front-end?
+The previous incarnation of the main page for Linjeforeningen Online was part of a much larger Django project and used a multitude of different technologies bundled together. With creating this project, the aim was to create a more standardized way to develop, with new technologies to enable a better development experience.
 
-## Hvordan?
-Første tingen som kommer til tankene er standardisering. Det er gjort et forsøk på å sette opp prosjektet i forskjellige 'apps' på samme måte som det er gjort i Django. Det er også gjort er forsøk på å få alle disse appene til å operere på samme måte, slik at det er lettere å sette seg inn i en hvis du kjenner en annen.
-Skal legges til wikiarktikler på arkitektur.
+## How will this project be created?
 
-Ting nummer to er TypeScript. Dette prosjeket er skrevet i TypeScript fermfor JavaScript. Hvorfor det, kan du vel spørre? Tja. Tanken baak det er at det skal gjøre det lettere å forstå applikasjonen, dataflyten og datastrukturene. I JavaScript er det veldig lett å lage objektstruktuter som er veldig vanskelige å forstå, og TypeScript kan hjelpe mye her både for den som skriver og den som skal lese det senere. Dette fører også til at en til en kan slippe unna React PropTypes. Forskjellen har blir at du ved TypeScript sjekker typer mens du skriver (egt. ved compile time), mens du md PropTypes sjekker mens programmet kjører (run time).
+It started with finding a set of technologies to work with.
+Earlier Dotkom projects had started using React as a base library, and a lot of the committee members were familiar with it.
+It was chosen to use TypeScript to make development easier, to make the code more understandable and less error-prone.
+
+The project is structured much like the Django apps of the [Onlineweb4](https://github.com/dotkom/onlineweb4) project. This was to make the structure of the application a bit more clear, as the different apps have little data in common with each other. Most apps a treated as their own 'page', but also contains reusable components and functions for other apps to include. The apps are mostly structured around the data they consume from different APIs.
 
  
