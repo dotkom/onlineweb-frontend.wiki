@@ -17,7 +17,7 @@ When linking to the application we want there to be as much correct information 
 Let us take linking to an event to a Facebook page as an example;
 In this situation, Facebook has to parse the linked website to find information about the correct page name, text and image to display. When linking to an event, it should find the event image, the event name, and event ingress. The parser reads through the HTML, not the rendered React app. It is therefore important to include such information in the initial HTML from the server.
 
-# How is it implemented?
+## How is it implemented?
 The `server` app contains an Express application which runs in Nodejs. This app is compiled with its' own Webpack config and entry point. The server catches incoming requests and renders the React components just like a browser would, but outputs it as a string of HTML markup instead of rendering it to the DOM. The HTML markup is then sent to the client, where the browser 'rehydrates' the HTML into the virtual React DOM, and React takes over the rendering from there. It is just the initial HTML which is rendered by the server.
 
 ## Async data
