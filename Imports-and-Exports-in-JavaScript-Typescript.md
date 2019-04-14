@@ -90,14 +90,24 @@ Both imports and exports are node with keywords instead of a built in function, 
 
 ### importing
 
-Example:
+#### Importing a default export
 ``` typescript
 // Importing a default export
 import luxon from 'luxon';
 
 const date = luxon.DateTime.local();
+```
 
-// Destructuring exported members
+##### Naming a default export
+When importing a default export, you can call it whatever you want.
+It is common to name it after the package you are importing, but it is not strictly necessary.
+``` typescript
+// This is valid, but please don't.
+import Angular from 'react';
+``` 
+
+#### Importing other exported members
+``` typescript
 import { DateTime } from 'luxon';
 
 const date = DateTime.local();
@@ -139,7 +149,7 @@ import React from 'react';
 JavaScript is an ever developing language, and due to its' users often adopting standards before they are finalized ([Read more about TC39 and the ECMAScript standard]() TODO: Write article about TC39), splits may occur in how things are done. (I need to read more about the reasoning for why and how this actually works...).
 
 For TypeScript, default imports are actually written like this:
-```
+``` typescript
 import * as React from 'react';
 // Or
 import * as React, { useState } from 'react';
@@ -153,11 +163,7 @@ This is what import `as` is for.
 Example:
 ``` typescript
 // If you just want to fuck shit up
-import React as Angular from 'react';
-
-class Foo extends Angular.Component {
-	...
-}
+import { useContext as useState } from 'react';
 
 // or an actual valid use case:
 import { routes as eventRoutes } from 'events/routes';
@@ -167,6 +173,39 @@ import { routes as articleRoutes } from 'article/routes';
 
 ### exporting
 
+#### Default exports:
+``` typescript
+// numToStr.js
+export default (num) => String(num);
+
+// Used like this
+import numToStr from 'numToStr';
+const str = numToStr(5); // '5'
+```
+
+#### Named exports:
+``` typescript
+// numToStr.js
+export const example = 5;
+export const numToString = (num) => String(num);
+
+// Used like this:
+import { example, numToStr } from 'numToStr';
+const str = numToStr(exampe);
+```
+
+#### Assinging to an export
+``` typescript
+// numToStr.js
+export const example = 5;
+export const numToStr = (num) => String(num);
+export default numToStr;
+
+// Can be imported like this:
+import numToStr, { example } from 'numToStr';
+// Or like this:
+import { example, numToStr } from 'numToStr';
+```
 
 ### Usage in typescript
 
