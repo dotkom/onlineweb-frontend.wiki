@@ -210,8 +210,18 @@ import numToStr, { example } from 'numToStr';
 import { example, numToStr } from 'numToStr';
 ```
 
-### Usage in typescript
-
 ## Webpack
+
+Webpack kinda does it own thing here. It reads both versions of imports, but bundles the entire thing into one large single file for, since the web browser cant read files from the web in the same way your computer does.
+
+The browser needs to load the files over the internet, which takes time.
+That is why we have async dynamic imports.
+
+``` typescript
+const foo = await import('foo');
+```
+
+**THey are however not really usable in that way yet, but works half way**
+Read more about Webpack Bundle splitting and dynaic imports [here]() // TODO: Write article about that...
 
 ## Preferred structure and ordering of imports
