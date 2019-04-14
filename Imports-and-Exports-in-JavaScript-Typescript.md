@@ -197,7 +197,10 @@ const str = numToStr(exampe);
 #### Assinging to an export
 ``` typescript
 // numToStr.js
-export const example = 5;
+
+const example = 5;
+export example;
+
 export const numToStr = (num) => String(num);
 export default numToStr;
 
