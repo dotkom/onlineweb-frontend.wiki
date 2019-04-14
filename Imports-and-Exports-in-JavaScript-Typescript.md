@@ -221,7 +221,5 @@ That is why we have async dynamic imports.
 const foo = await import('foo');
 ```
 
-**THey are however not really usable in that way yet, but works half way**
+**They are however not really usable in that way yet, but works half way**
 Read more about Webpack Bundle splitting and dynaic imports [here]() // TODO: Write article about that...
-
-## Preferred structure and ordering of imports
