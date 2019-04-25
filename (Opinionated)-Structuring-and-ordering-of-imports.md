@@ -23,10 +23,9 @@ import React, { useState } from 'react';
 This project has been set up with a base folder, which is the `src` folder.
 This means any import can be done relative to that.
 
-Any file file note residing in the same module as the one the current file is in, it should be imported with a root relative route.
+Any file not residing in the same module as the current file should be imported with a root relative route.
 
-May be a good thing to import as root relative if the path looks like this as well: `../../../models/Something`;
-But I won't strictly condone that.
+It may be a good thing to import as root relative if the path looks like this as well: ../../../models/Something; But I won't strictly condone that.
 
 ``` typescript
 import { Link } from 'core/component/Router';
@@ -34,7 +33,7 @@ import { IEvent } from 'event/models/Event';
 ```
 
 ### local imports
-The last block of imports is the local imports.
+The last block of imports is local imports.
 
 These are mostly imports inside the same folder or sub-folders.
 
