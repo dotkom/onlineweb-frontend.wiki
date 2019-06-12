@@ -68,6 +68,8 @@ export OW4_DJANGO_BASE_URL='https://ow-backend.ngrok.io'
 export OW4_DJANGO_DEVELOPMENT_HTTPS=True
 # Set the public url for the webpack dev server. NOTE: Do not add 'https://' at the start, and do not add quotes around the address!
 export WEBPACK_DEV_PUBLIC_IP=ow-webpack.ngrok.io
+# Set the displayed public port as the proxy port
+export WEBPACK_DEV_PUBLIC_PORT=443
 # Set webpack dev server to HTTPS mode
 export WEBPACK_DEV_HTTPS=true
 ```
